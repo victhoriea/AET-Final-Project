@@ -1,0 +1,113 @@
+/* NUMBER PAD */
+
+        #numButtonStyle {
+            -fx-font-family: "Segoe UI";
+            -fx-font-size: 25pt;
+            -fx-font-weight: bold;
+            -fx-text-fill: #0D3D63;
+            -fx-padding: 3pt 15pt;
+            -fx-background-radius: 15;
+            -fx-border-radius: 10;
+            -fx-background-color: linear-gradient(white, lightgray);
+            -fx-border-color: linear-gradient(#0D3C63, #84B9E1);
+            -fx-border-width: 6pt;
+        }
+
+        #numButtonStyle:hover {
+            -fx-background-color: linear-gradient(lightgray, white);
+        }
+
+/* BACK BUTTON DRAFT
+
+        #backButtonStyle1 {
+            -fx-font-family: "Segoe UI";
+            -fx-font-size: 22pt;
+            -fx-font-weight: bold;
+            -fx-text-fill: white;
+            -fx-padding: 3pt 15pt;
+            -fx-background-radius: 30;
+            -fx-background-color: linear-gradient(#0D3D63, #08263F);
+            -fx-min-width: 120pt;
+        }
+*/
+
+/* BACK BUTTON (FINAL) */
+        #backButtonStyle1:hover {
+            -fx-background-color: linear-gradient(#08263F, #0D3D63);
+        }
+
+        #backButtonStyle {
+            -fx-font-family: "Segoe UI";
+            -fx-font-size: 27pt;
+            -fx-text-fill: white;
+            -fx-padding: 8pt 17pt;
+            -fx-background-radius: 5;
+            -fx-background-color: #0D3D63;
+        }
+
+        #backButtonStyle:hover {
+            -fx-background-color: #08304F;
+            -fx-background-radius: 5;
+        }
+
+
+
+/* MENU BUTTONS */
+
+        #menuNumButtonStyle {
+                    -fx-min-width: 50pt;
+                    -fx-font-family: "Segoe UI";
+                    -fx-font-size: 25pt;
+                    -fx-font-weight: bold;
+                    -fx-text-fill: #0D3D63;
+                    -fx-padding: 2pt 2pt;
+                    -fx-background-radius: 100;
+                    -fx-border-radius: 100;
+                    -fx-background-color: linear-gradient(white, lightgray);
+                    -fx-border-color: linear-gradient(#0D3C63, #84B9E1);
+                    -fx-border-width: 7pt;
+        }
+
+        #menuNumButtonStyle:hover {
+            -fx-background-color: linear-gradient(lightgray, white);
+        }
+
+        #leftMenuButtonStyle {
+                    -fx-min-width: 230pt;
+                    -fx-min-height: 47.5pt;
+                    -fx-font-family: "Segoe UI Regular";
+                    -fx-font-size: 27pt;
+                    -fx-text-fill: #0D3D63;
+                    -fx-padding: 5pt 15pt;
+                    -fx-background-radius: 22;
+                    -fx-background-color: linear-gradient(white, lightgray);
+                    -fx-alignment: CENTER_LEFT;
+                }
+
+        #leftMenuButtonStyle:hover {
+                    -fx-background-color: linear-gradient(lightgray, white);
+                }
+
+
+        #rightMenuButtonStyle {
+                -fx-min-width: 230pt;
+                -fx-min-height: 47.5pt;
+                -fx-font-family: "Segoe UI Regular";
+                -fx-font-size: 27pt;
+                -fx-text-fill: #0D3D63;
+                -fx-padding: 5pt 15pt;
+                -fx-background-radius: 22;
+                -fx-background-color: linear-gradient(white, lightgray);
+                 -fx-alignment: CENTER_RIGHT;
+                        }
+
+        #rightMenuButtonStyle:hover {
+                    -fx-background-color: linear-gradient(lightgray, white);
+                }
+
+
+
+
+
+
+
